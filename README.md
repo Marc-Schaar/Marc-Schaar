@@ -16,7 +16,7 @@ mit klarer Architektur, testgetrieben und automatisiert ausgeliefert.
 
 ## Kurzprofil
 
-Full-Stack-Entwickler mit Schwerpunkt auf **Django REST Framework** im Backend und **Angular** im Frontend. Beruflich entwickle und betreibe ich eine produktive Dokumentationsplattform für Prüfungen und Wartungen – von Datenmodell und API-Design über PDF-Erzeugung und Schnittstellen zu Drittsystemen bis zum Deployment auf eigenem Linux-Server.
+Full-Stack-Entwickler mit Schwerpunkt auf **Django REST Framework** im Backend und **Angular** im Frontend. Beruflich arbeite ich durchgängig über den gesamten Stack – von Datenmodell und API-Design über PDF-Erzeugung und Schnittstellen zu Drittsystemen bis zum Deployment auf eigenem Linux-Server.
 
 Mein Anspruch: fachlich komplexe Abläufe in Software übersetzen, die verständlich, testbar und wartbar bleibt.
 
@@ -118,7 +118,7 @@ Slack-inspirierter Messenger mit Channels, Threads, Direktnachrichten und Mentio
 
 </details>
 
-**Beruflich & nicht öffentlich:** Dokumentationsplattform für Prüfungen und Wartungen (Django 5.2 LTS, DRF, Angular 22, PDF-Erzeugung, digitale Signatur, IP-gesicherte Integrations-API) sowie ein Backend für Instandhaltung und Lufttüchtigkeit von Segelflugzeugen nach Part-ML/Part-CAO (Django 6, PostgreSQL 18, Python 3.14). Details gern im Gespräch.
+**Beruflich & nicht öffentlich:** Django 5.2 LTS / 6 · DRF · Angular 22 · Python 3.14 · PostgreSQL 18 · PDF-Erzeugung · digitale Signatur · IP-gesicherte Integrations-APIs. Details gern im Gespräch.
 
 ---
 
